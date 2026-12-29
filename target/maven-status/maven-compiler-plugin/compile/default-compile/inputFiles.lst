@@ -1,0 +1,9 @@
+/Users/raullow/Documents/Duoc/Repos/fullstack/ms/ms-citas-medicas/src/main/java/com/example/mscitasmedicas/MsCitasMedicasApplication.java
+/Users/raullow/Documents/Duoc/Repos/fullstack/ms/ms-citas-medicas/src/main/java/com/example/mscitasmedicas/controller/CitaMedicaController.java
+/Users/raullow/Documents/Duoc/Repos/fullstack/ms/ms-citas-medicas/src/main/java/com/example/mscitasmedicas/dto/CitaMedicaRequestDTO.java
+/Users/raullow/Documents/Duoc/Repos/fullstack/ms/ms-citas-medicas/src/main/java/com/example/mscitasmedicas/dto/CitaMedicaResponseDTO.java
+/Users/raullow/Documents/Duoc/Repos/fullstack/ms/ms-citas-medicas/src/main/java/com/example/mscitasmedicas/exception/GlobalExceptionHandler.java
+/Users/raullow/Documents/Duoc/Repos/fullstack/ms/ms-citas-medicas/src/main/java/com/example/mscitasmedicas/exception/ResourceNotFoundException.java
+/Users/raullow/Documents/Duoc/Repos/fullstack/ms/ms-citas-medicas/src/main/java/com/example/mscitasmedicas/model/CitaMedica.java
+/Users/raullow/Documents/Duoc/Repos/fullstack/ms/ms-citas-medicas/src/main/java/com/example/mscitasmedicas/repository/CitaMedicaRepository.java
+/Users/raullow/Documents/Duoc/Repos/fullstack/ms/ms-citas-medicas/src/main/java/com/example/mscitasmedicas/service/CitaMedicaService.java

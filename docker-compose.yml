@@ -1,0 +1,13 @@
+services:
+  ms-citas-medicas:
+    build: .
+    image: ms-citas-medicas:latest
+    container_name: ms-citas-medicas
+    ports:
+      - "8081:8081"
+    environment:
+      SPRING_DATASOURCE_URL: "jdbc:oracle:thin:@fullstack_medium?TNS_ADMIN=/app/wallet"
+      SPRING_DATASOURCE_USERNAME: "ADMIN"
+      SPRING_DATASOURCE_PASSWORD: "Oracle123456"
+      SPRING_DATASOURCE_DRIVER_CLASS_NAME: "oracle.jdbc.OracleDriver"
+      SPRING_JPA_HIBERNATE_DDL_AUTO: "none"
